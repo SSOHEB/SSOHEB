@@ -1,14 +1,3 @@
-
-<div align="center">
-
-<img src="./imge1.png" width="100%" alt="Greetings">
-
-</div>
-
-<br>
-
-<div align="center">
-
 ### **I’m learning through open source and building projects inspired by what I discover.**
 
 **I use first-principles thinking to break down problems, connect knowledge, and understand how things work from the ground up.**
