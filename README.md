@@ -1,6 +1,6 @@
 ### **I’m learning through open source and building projects inspired by what I discover.**
 
-**I use first-principles thinking to break down problems, connect knowledge, and understand how things work from the ground up.**
+**I use first principles thinking to break down problems, connect knowledge, and understand how things work from the ground up.**
 
 <br>
 
